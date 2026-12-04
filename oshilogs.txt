@@ -12,63 +12,68 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Novira =====
-[1]Novira      |03:17:22 | 03-12-2026| login OK @mnoviraa | score=3980 rank=1543
-[1]Novira      |03:17:22 | 03-12-2026| serverTime=2026-12-03T03:17:22.000Z local=2026-12-03T03:17:22.631Z
+[1]Novira      |04:53:13 | 04-12-2026| login OK @mnoviraa | score=4020 rank=1538
+[1]Novira      |04:53:13 | 04-12-2026| serverTime=2026-12-04T04:53:12.000Z local=2026-12-04T04:53:13.132Z
 --> [1]Novira menjalankan: Claim Daily
-[1]Novira      |03:17:24 | 03-12-2026| daily: sudah klaim (already=true) score=3980
---> [1]Novira menjalankan: Auto All Tasks (4 pending)
-[1]Novira      |03:17:25 | 03-12-2026| [1/4] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mnoviraa/status/2128327153727322583
-[1]Novira      |03:17:25 | 03-12-2026| delay 10s...
-[1]Novira      |03:17:37 | 03-12-2026| [2/4] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mnoviraa/status/2128327323244421946
-[1]Novira      |03:17:37 | 03-12-2026| delay 10s...
-[1]Novira      |03:17:49 | 03-12-2026| [3/4] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mnoviraa/status/2128327450268037535
-[1]Novira      |03:17:49 | 03-12-2026| delay 10s...
-[1]Novira      |03:18:00 | 03-12-2026| [4/4] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mnoviraa/status/2128327603749630243
-[1]Novira      |03:18:00 | 03-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Novira      |03:18:01 | 03-12-2026| [1/1] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128316513841230 | proof=https://x.com/mnoviraa/status/2128327500735844364
+[1]Novira      |04:53:14 | 04-12-2026| daily: OK +10 poin score=4030
+--> [1]Novira menjalankan: Auto All Tasks (7 pending)
+[1]Novira      |04:53:15 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713821019421839
+[1]Novira      |04:53:15 | 04-12-2026| delay 10s...
+[1]Novira      |04:53:26 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713712219640128
+[1]Novira      |04:53:26 | 04-12-2026| delay 10s...
+[1]Novira      |04:53:37 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713892863555515
+[1]Novira      |04:53:37 | 04-12-2026| delay 10s...
+[1]Novira      |04:53:48 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713880793644652
+[1]Novira      |04:53:48 | 04-12-2026| delay 10s...
+[1]Novira      |04:53:59 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713956646262539
+[1]Novira      |04:53:59 | 04-12-2026| delay 10s...
+[1]Novira      |04:54:10 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713936455983900
+[1]Novira      |04:54:10 | 04-12-2026| delay 10s...
+[1]Novira      |04:54:22 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/mnoviraa/status/2128713895066724932
+[1]Novira      |04:54:22 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Novira      |04:54:23 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/mnoviraa/status/2128714085264551598
 --> [1]Novira menjalankan: Watch Anime
-[1]Novira      |03:18:02 | 03-12-2026| watch: semua video sudah completed
+[1]Novira      |04:54:23 | 04-12-2026| watch: semua video sudah completed
 --> [1]Novira menjalankan: Read Article
-[1]Novira      |03:18:04 | 03-12-2026| news: 35/37 artikel selesai dibaca
-[1]Novira      |03:18:04 | 03-12-2026| mint eligibility: {"userId":"1888269360403529729","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mnovira","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Novira      |03:18:11 | 03-12-2026| news [1/2] oshi-cashtag-on-x-2026-12: OK completed=36
-[1]Novira      |03:18:19 | 03-12-2026| news [2/2] oshi-cashback-swap-2026-12: OK completed=37
+[1]Novira      |04:54:24 | 04-12-2026| news: 37/38 artikel selesai dibaca
+[1]Novira      |04:54:25 | 04-12-2026| mint eligibility: {"userId":"1888269360403529729","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mnovira","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Novira      |04:54:32 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
 --> [1]Novira menjalankan: Quiz Anime
 --> [1]Novira menjalankan: Music Missions (realtime, bisa lama!)
-[1]Novira      |03:18:22 | 03-12-2026| music: kedua misi sudah tercapai, stop
-[1]Novira      |03:18:23 | 03-12-2026| mission music-listens-10: sudah diklaim
-[1]Novira      |03:18:23 | 03-12-2026| mission music-minutes-30: sudah diklaim
-[1]Novira      |03:18:23 | 03-12-2026| mission anime-completed-3: sudah diklaim
+[1]Novira      |04:54:35 | 04-12-2026| music: kedua misi sudah tercapai, stop
+[1]Novira      |04:54:35 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Novira      |04:54:35 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novira      |04:54:35 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novira menjalankan: Claim Missions
-[1]Novira      |03:18:23 | 03-12-2026| mission music-listens-10: sudah diklaim
-[1]Novira      |03:18:23 | 03-12-2026| mission music-minutes-30: sudah diklaim
-[1]Novira      |03:18:23 | 03-12-2026| mission anime-completed-3: sudah diklaim
+[1]Novira      |04:54:35 | 04-12-2026| mission music-listens-10: sudah diklaim
+[1]Novira      |04:54:35 | 04-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novira      |04:54:35 | 04-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novira menjalankan: Check Eligibility
 
 --- eligibility [1]Novira ---
-  @mnoviraa | score=3980 rank=1543
-  tasks    [################----] 17/21
+  @mnoviraa | score=4020 rank=1538
+  tasks    [############--------] 11/18
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 37/37
+  artikel  [####################] 38/38
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Novira menjalankan: Read Manga
-[1]Novira      |03:18:26 | 03-12-2026| manga: 0/13 chapter belum completed
+[1]Novira      |04:54:37 | 04-12-2026| manga: 0/13 chapter belum completed
 --> [1]Novira menjalankan: Get Gift
-[1]Novira      |03:18:27 | 03-12-2026| gift: 3/12 belum diterima
-[1]Novira      |03:18:28 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novira      |03:18:31 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novira      |03:18:33 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novira      |04:54:39 | 04-12-2026| gift: 3/12 belum diterima
+[1]Novira      |04:54:39 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novira      |04:54:42 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novira      |04:54:44 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Novira menjalankan: Setup Profile
-[1]Novira      |03:18:36 | 03-12-2026| profile: bio="https://x.com/mnoviraa" fav=amato rewardAt=1791684557
-[1]Novira      |03:18:36 | 03-12-2026| profile: bonus sudah diklaim, skip
+[1]Novira      |04:54:46 | 04-12-2026| profile: bio="https://x.com/mnoviraa" fav=amato rewardAt=1791684557
+[1]Novira      |04:54:46 | 04-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Novira menjalankan: Bind Wallet
-[1]Novira      |03:18:36 | 03-12-2026| wallet: sudah terikat 4ZNAq7ciQb... (solana)
+[1]Novira      |04:54:47 | 04-12-2026| wallet: sudah terikat 4ZNAq7ciQb... (solana)
 
 == RINGKASAN ==
-- Novira: daily=already | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 2 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Novira: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
